@@ -37,20 +37,30 @@ function hostOk() {
     m.style.color = "green";
   }
 }
+
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "Failed to Load! Restart Your Console ...";
+    m.innerHTML = "Failed to Load! Restart Your Console ...<br><br><span style='font-size:20px; color:#0d47a1;'>فشل التحميل! أعد تشغيل الجهاز ...</span>";
     m.style.color = "red";
   }
 }
+
 function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN is Already Loaded ...";
+  if (m) {
+    m.innerHTML = "GoldHEN is Already Loaded ...<br><br><span style='font-size:20px; color:#0d47a1;'>GoldHEN محمّل بالفعل ...</span>";
+    m.style.color = "green";
+  }
 }
+
 function hostRetry() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "Failed to Load! Reopen the Browser ...";
+  if (m) {
+    m.innerHTML = "Failed to Load! Reopen the Browser ...<br><br><span style='font-size:20px; color:#0d47a1;'>فشل التحميل! أعد فتح المتصفح ...</span>";
+    m.style.color = "red";
+  }
+}
 }
 
 /* The retry notice. Two things lead here: the chain throws, or it stalls
