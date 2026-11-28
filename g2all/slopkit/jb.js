@@ -33,7 +33,7 @@ const params = new URLSearchParams(location.search);
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "GoldHEN Loaded! Close Browser and Have Fun ✔";
+    m.innerHTML = "GoldHEN Loaded! Close Browser and Have Fun ";
     m.style.color = "green";
   }
 }
