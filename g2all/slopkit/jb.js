@@ -61,7 +61,6 @@ function hostRetry() {
     m.style.color = "red";
   }
 }
-}
 
 /* The retry notice. Two things lead here: the chain throws, or it stalls
    without a word. The watchdog covers the second case. It cannot fire when
