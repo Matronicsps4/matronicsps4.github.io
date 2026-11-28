@@ -38,7 +38,7 @@ function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
     m.innerHTML = "Failed to Load! Restart Your Console ...";
-    m.style.color = "yellow";
+    m.style.color = "red";
   }
 }
 function hostAlready() {
