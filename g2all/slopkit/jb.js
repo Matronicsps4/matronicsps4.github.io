@@ -32,7 +32,10 @@ const params = new URLSearchParams(location.search);
 
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN v2.4b18.14 Loaded ...";
+  if (m) {
+    m.innerHTML = "GoldHEN Loaded! Close Browser and Have Fun 🎮<br><br><span style='font-size:20px; color:#0d47a1;'>تم تحميل GoldHEN بنجاح! أغلق المتصفح واستمتع 🎮</span>";
+    m.style.color = "green";
+  }
 }
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
