@@ -14,7 +14,7 @@ body {
     color: #1a2332;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     text-align: center;
-    padding: 0 15px 30px 15px; /* Top padding removed for banner */
+    padding: 0 15px 30px 15px;
 }
 
 h1 {
@@ -31,46 +31,68 @@ a {
 
 /* ---------- Top Brand Banner ---------- */
 .top-banner {
-    background-color: #0d47a1;
-    background-image: linear-gradient(90deg, #0d47a1, #1565c0);
+    background: linear-gradient(135deg, #0d47a1 0%, #1565c0 50%, #1e88e5 100%);
     color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 12px 30px;
-    margin: 0 -15px 30px -15px; /* Stretches full width */
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 14px 40px;
+    margin: 0 -15px 35px -15px;
+    box-shadow: 0 6px 20px rgba(13, 71, 161, 0.35);
+    border-bottom: 3px solid #ffc107;
+    position: relative;
+}
+
+.top-banner::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #ffc107, transparent);
 }
 
 .banner-left {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 18px;
 }
 
 .banner-left img {
-    width: 55px;
-    height: 55px;
+    width: 60px;
+    height: 60px;
     border-radius: 50%;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.2);
 }
 
 .banner-brand {
-    font-size: 24px;
-    font-weight: 800;
-    letter-spacing: 2px;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 3px;
     text-transform: uppercase;
     color: #ffffff;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .banner-right {
-    font-size: 18px;
-    font-weight: 600;
-    background: rgba(255, 255, 255, 0.15);
-    padding: 8px 16px;
-    border-radius: 8px;
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    letter-spacing: 1px;
+    font-size: 20px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 10px 22px;
+    border-radius: 50px;
+    border: 1.5px solid rgba(255, 255, 255, 0.35);
+    letter-spacing: 1.5px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.banner-right:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: scale(1.03);
 }
 
 /* ---------- Header ---------- */
