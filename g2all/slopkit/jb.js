@@ -33,7 +33,7 @@ const params = new URLSearchParams(location.search);
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "GoldHEN Loaded! Close Browser and Have Fun 🎮<br><br><span style='font-size:20px; color:#0d47a1;'>تم تحميل GoldHEN بنجاح! أغلق المتصفح واستمتع 🎮</span>";
+    m.innerHTML = "GoldHEN Loaded! Close Browser and Have Fun 🎮";
     m.style.color = "green";
   }
 }
@@ -41,7 +41,7 @@ function hostOk() {
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "Failed to Load! Restart Your Console ...<br><br><span style='font-size:20px; color:#0d47a1;'>فشل التحميل! أعد تشغيل الجهاز ...</span>";
+    m.innerHTML = "Failed to Load! Restart Your Console ...";
     m.style.color = "red";
   }
 }
@@ -49,7 +49,7 @@ function hostFail() {
 function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "GoldHEN is Already Loaded ...<br><br><span style='font-size:20px; color:#0d47a1;'>GoldHEN محمّل بالفعل ...</span>";
+    m.innerHTML = "GoldHEN is Already Loaded ...";
     m.style.color = "green";
   }
 }
@@ -57,7 +57,7 @@ function hostAlready() {
 function hostRetry() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "Failed to Load! Reopen the Browser ...<br><br><span style='font-size:20px; color:#0d47a1;'>فشل التحميل! أعد فتح المتصفح ...</span>";
+    m.innerHTML = "Failed to Load! Reopen the Browser ...";
     m.style.color = "red";
   }
 }
